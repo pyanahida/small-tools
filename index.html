@@ -44,6 +44,18 @@
     count++;
     refresh();
   }
+  function toBase64MIME(str) {
+    // Str -> UTF-8 byte
+    const bytes = new TextEncoder().encode(str);
+    
+    // byte -> Base64 (Browser Environment)
+    let binary = '';
+    bytes.forEach(b => binary += String.fromCharCode(b));
+    let base64 = btoa(binary);
+    
+    // New line per 76 chars
+    return base64.replace(/(.{76})/g, '$1\n').trim();
+  }
 
   // Refresh
   function refresh() {
