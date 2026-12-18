@@ -23,14 +23,20 @@
   <button onclick="counterCount()">Count</button>
   <button onclick="counterReset()">Reset</button>
 <script>
+  // vars
   let count = 0;
+
+  // don
+  const DOM = {
+    CountShow: document.getElementById('count-show')
+  }
   function counterReset() {
     count=0;
-    document.getElementById('count-show').textContent  = count;
+    DOM.CountShow('count-show').textContent  = count;
   }
   function counterCount() {
     count++;
-    document.getElementById('count-show').textContent  = count;
+    DOM.CountShow('count-show').textContent  = count;
   }
 </script>
 </body>
