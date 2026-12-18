@@ -5,16 +5,30 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Small tools</title>
 <style>
-  
+  body {
+    background-color: #FFF;
+    color: #000;
+  }
+  button {
+    border: 1px solid #000;
+    background-color: #000;
+    color: #FFF;
+    border-radius: 2px;
+  }
 </style>
 </head>
 <body>
   <h3>Counter</h3>
   <p id="count-show">0</p>
-  <button onclick="counter()">Count</button>
+  <button onclick="counterCount()">Count</button>
+  <button onclick="counterReset()">Reset</button>
 <script>
   let count = 0;
-  function counter() {
+  function counterReset() {
+    count=0;
+    document.getElementById('count-show').textContent  = count;
+  }
+  function counterCount() {
     count++;
     document.getElementById('count-show').textContent  = count;
   }
