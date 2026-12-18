@@ -10,8 +10,8 @@
     color: #000;
   }
   button {
-    border: 1px solid #000;
-    background-color: #000;
+    border: none;
+    background-color: #17A8FF;
     color: #FFF;
     border-radius: 2px;
   }
@@ -22,13 +22,17 @@
   <p id="count-show">0</p>
   <button onclick="counterCount()">Count</button>
   <button onclick="counterReset()">Reset</button>
+
+  <h3>Base 64 (WIP)</h3>
+  <textarea id="base64-ipt"></textarea>
 <script>
   // vars
   let count = 0;
 
   // dom
   const DOM = {
-    CountShow: document.getElementById('count-show')
+    CountShow: document.getElementById('count-show'),
+    BaselsIpt: document.getElementById('base64-ipt')
   }
 
   // Functions
