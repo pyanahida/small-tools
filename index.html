@@ -26,18 +26,38 @@
   // vars
   let count = 0;
 
-  // don
+  // dom
   const DOM = {
     CountShow: document.getElementById('count-show')
   }
+
+  // Functions
   function counterReset() {
     count=0;
-    DOM.CountShow('count-show').textContent  = count;
+    refresh();
   }
   function counterCount() {
     count++;
+    refresh();
+  }
+
+  // Refresh
+  function refresh() {
     DOM.CountShow('count-show').textContent  = count;
   }
 </script>
 </body>
 </html>
+
+
+
+
+
+
+
+
+
+
+
+
+
