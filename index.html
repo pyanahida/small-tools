@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Small tools</title>
+<style>
+  
+</style>
+</head>
+<body>
+  <h3>Counter</h3>
+  <p id="count-show">0</p>
+  <button onclick="counter()">Count</button>
+<script>
+  let count = 0;
+  function counter() {
+    count++;
+    document.getElementById('count-show').textContent  = count;
+  }
+</script>
+</body>
+</html>
